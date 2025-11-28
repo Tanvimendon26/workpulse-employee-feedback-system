@@ -1,0 +1,223 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>WorkPulse - Submit Feedback</title>
+    <link rel="stylesheet" href="css/style.css">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.0.0-beta3/css/all.min.css">
+</head>
+<body>
+    <header>
+        <div class="logo">
+            <i class="fas fa-comments"></i>
+            <h1>WorkPulse</h1>
+        </div>
+        <nav>
+            <ul>
+                <li><a href="feedback.html" class="active">Submit Feedback</a></li>
+                <li><a href="#" id="logout-btn">Logout</a></li>
+            </ul>
+        </nav>
+        <div class="theme-toggle">
+            <i class="fas fa-moon"></i>
+            <label class="switch">
+                <input type="checkbox" id="theme-switch">
+                <span class="slider round"></span>
+            </label>
+            <i class="fas fa-sun"></i>
+        </div>
+    </header>
+
+    <div class="container">
+        <div class="feedback-form">
+            <h2>Share Your Workplace Experience</h2>
+            <div id="feedback-message" class="message"></div>
+
+            <form id="employee-feedback-form">
+                <!-- Name -->
+                <div class="form-group">
+                    <label for="name">Your Name</label>
+                    <input type="text" id="name" name="name" required>
+                </div>
+
+                <!-- Department -->
+                <div class="form-group">
+                    <label for="department">Department</label>
+                    <select id="department" name="department" required>
+                        <option value="">Select Department</option>
+                        <option value="HR">HR</option>
+                        <option value="Sales">Sales</option>
+                        <option value="Tech">Tech</option>
+                        <option value="Design">Design</option>
+                        <option value="Finance">Finance</option>
+                        <option value="Operations">Operations</option>
+                    </select>
+                </div>
+
+                <!-- Overall Rating -->
+                <div class="form-group">
+                    <label>Overall Rating</label>
+                    <div class="rating">
+                        <input type="radio" id="star5" name="rating" value="5" required>
+                        <label for="star5" title="5 stars"><i class="fas fa-star"></i></label>
+
+                        <input type="radio" id="star4" name="rating" value="4">
+                        <label for="star4" title="4 stars"><i class="fas fa-star"></i></label>
+
+                        <input type="radio" id="star3" name="rating" value="3">
+                        <label for="star3" title="3 stars"><i class="fas fa-star"></i></label>
+
+                        <input type="radio" id="star2" name="rating" value="2">
+                        <label for="star2" title="2 stars"><i class="fas fa-star"></i></label>
+
+                        <input type="radio" id="star1" name="rating" value="1">
+                        <label for="star1" title="1 star"><i class="fas fa-star"></i></label>
+                    </div>
+                </div>
+
+                <!-- Questions Section -->
+                <div class="questions-section">
+                    <h3>Please Rate The Following:</h3>
+
+                    <div class="question-item">
+                        <label>How satisfied are you with the work environment?</label>
+                        <div class="rating-group">
+                            <input type="radio" id="work-env-1" name="work-environment" value="1" required>
+                            <label for="work-env-1">1</label>
+                            <input type="radio" id="work-env-2" name="work-environment" value="2">
+                            <label for="work-env-2">2</label>
+                            <input type="radio" id="work-env-3" name="work-environment" value="3">
+                            <label for="work-env-3">3</label>
+                            <input type="radio" id="work-env-4" name="work-environment" value="4">
+                            <label for="work-env-4">4</label>
+                            <input type="radio" id="work-env-5" name="work-environment" value="5">
+                            <label for="work-env-5">5</label>
+                        </div>
+                    </div>
+
+                    <div class="question-item">
+                        <label>How fair is gender equality in the workplace?</label>
+                        <div class="rating-group">
+                            <input type="radio" id="gender-eq-1" name="gender-equality" value="1" required>
+                            <label for="gender-eq-1">1</label>
+                            <input type="radio" id="gender-eq-2" name="gender-equality" value="2">
+                            <label for="gender-eq-2">2</label>
+                            <input type="radio" id="gender-eq-3" name="gender-equality" value="3">
+                            <label for="gender-eq-3">3</label>
+                            <input type="radio" id="gender-eq-4" name="gender-equality" value="4">
+                            <label for="gender-eq-4">4</label>
+                            <input type="radio" id="gender-eq-5" name="gender-equality" value="5">
+                            <label for="gender-eq-5">5</label>
+                        </div>
+                    </div>
+
+                    <div class="question-item">
+                        <label>How effective is communication within your team?</label>
+                        <div class="rating-group">
+                            <input type="radio" id="comm-1" name="communication" value="1" required>
+                            <label for="comm-1">1</label>
+                            <input type="radio" id="comm-2" name="communication" value="2">
+                            <label for="comm-2">2</label>
+                            <input type="radio" id="comm-3" name="communication" value="3">
+                            <label for="comm-3">3</label>
+                            <input type="radio" id="comm-4" name="communication" value="4">
+                            <label for="comm-4">4</label>
+                            <input type="radio" id="comm-5" name="communication" value="5">
+                            <label for="comm-5">5</label>
+                        </div>
+                    </div>
+
+                    <div class="question-item">
+                        <label>How supportive is management and leadership?</label>
+                        <div class="rating-group">
+                            <input type="radio" id="mgmt-1" name="management" value="1" required>
+                            <label for="mgmt-1">1</label>
+                            <input type="radio" id="mgmt-2" name="management" value="2">
+                            <label for="mgmt-2">2</label>
+                            <input type="radio" id="mgmt-3" name="management" value="3">
+                            <label for="mgmt-3">3</label>
+                            <input type="radio" id="mgmt-4" name="management" value="4">
+                            <label for="mgmt-4">4</label>
+                            <input type="radio" id="mgmt-5" name="management" value="5">
+                            <label for="mgmt-5">5</label>
+                        </div>
+                    </div>
+
+                    <div class="question-item">
+                        <label>How satisfied are you with growth opportunities?</label>
+                        <div class="rating-group">
+                            <input type="radio" id="growth-1" name="growth" value="1" required>
+                            <label for="growth-1">1</label>
+                            <input type="radio" id="growth-2" name="growth" value="2">
+                            <label for="growth-2">2</label>
+                            <input type="radio" id="growth-3" name="growth" value="3">
+                            <label for="growth-3">3</label>
+                            <input type="radio" id="growth-4" name="growth" value="4">
+                            <label for="growth-4">4</label>
+                            <input type="radio" id="growth-5" name="growth" value="5">
+                            <label for="growth-5">5</label>
+                        </div>
+                    </div>
+
+                    <div class="question-item">
+                        <label>Would you recommend this company to others?</label>
+                        <div class="radio-group">
+                            <input type="radio" id="recommend-yes" name="recommend" value="Yes" required>
+                            <label for="recommend-yes">Yes</label>
+                            <input type="radio" id="recommend-no" name="recommend" value="No">
+                            <label for="recommend-no">No</label>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Improvement -->
+                <div class="form-group">
+                    <label for="improvement">What would you like to improve?</label>
+                    <select id="improvement" name="improvement">
+                        <option value="">Select Category</option>
+                        <option value="Work environment">Work environment</option>
+                        <option value="Salary fairness">Salary fairness</option>
+                        <option value="Recognition system">Recognition system</option>
+                        <option value="Communication">Communication</option>
+                        <option value="Other">Other</option>
+                    </select>
+                </div>
+
+                <!-- Comments -->
+                <div class="form-group">
+                    <label for="comments">Additional Comments</label>
+                    <textarea id="comments" name="comments" rows="4"></textarea>
+                </div>
+
+                <!-- Anonymous -->
+                <div class="form-group checkbox">
+                    <input type="checkbox" id="anonymous" name="anonymous">
+                    <label for="anonymous">Submit anonymously</label>
+                </div>
+
+                <button type="submit" class="btn btn-primary">Submit Feedback</button>
+            </form>
+        </div>
+    </div>
+
+    <!-- Thank You Modal -->
+    <div id="thank-you-modal" class="modal">
+        <div class="modal-content">
+            <span class="close close-modal">&times;</span>
+            <div class="thank-you-message">
+                <i class="fas fa-check-circle"></i>
+                <h3>Thank you for your feedback!</h3>
+                <p>Your input helps us improve the workplace experience.</p>
+                <button class="btn btn-primary close-modal">Close</button>
+            </div>
+        </div>
+    </div>
+
+    <footer>
+        <p>&copy; 2025 WorkPulse - Employee Feedback System</p>
+    </footer>
+
+    <script src="js/script.js"></script>
+</body>
+</html>

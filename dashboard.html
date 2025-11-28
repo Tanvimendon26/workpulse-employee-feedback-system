@@ -1,0 +1,140 @@
+<!DOCTYPE html>
+<html lang="en">
+    <head>
+        <meta charset="UTF-8">
+        <meta name="viewport" content="width=device-width, initial-scale=1.0">
+        <title>WorkPulse - Admin Dashboard</title>
+        <link rel="stylesheet" href="css/style.css">
+        <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.0.0-beta3/css/all.min.css">
+        <!-- Analytics Libraries -->
+        <script src="https://cdn.jsdelivr.net/npm/chart.js"></script>
+        <script src="https://cdnjs.cloudflare.com/ajax/libs/jspdf/2.5.1/jspdf.umd.min.js"></script>
+    </head>
+<body>
+    <header>
+        <div class="logo">
+            <i class="fas fa-comments"></i>
+            <h1>WorkPulse</h1>
+        </div>
+        <nav>
+            <ul>
+                <li><a href="dashboard.html" class="active">Dashboard</a></li>
+                <li><a href="#" id="logout-btn">Logout</a></li>
+            </ul>
+        </nav>
+        <div class="theme-toggle">
+            <i class="fas fa-moon"></i>
+            <label class="switch">
+                <input type="checkbox" id="theme-switch">
+                <span class="slider round"></span>
+            </label>
+            <i class="fas fa-sun"></i>
+        </div>
+    </header>
+
+    <div class="container">
+        <div class="dashboard">
+            <div class="dashboard-header">
+                <h2>Admin Dashboard</h2>
+                <div class="dashboard-actions">
+                    <button id="export-pdf-btn" class="btn btn-secondary">
+                        <i class="fas fa-file-pdf"></i> Export PDF
+                    </button>
+                    <button id="clear-data-btn" class="btn btn-danger">
+                        <i class="fas fa-trash"></i> Clear Feedback
+                    </button>
+                </div>
+            </div>
+
+            <!-- Dashboard Main Content -->
+            <div class="dashboard-content">
+                <!-- Analytics Summary Section -->
+                <div class="stats-container">
+                    <div class="stat-card">
+                        <div class="stat-icon"><i class="fas fa-users"></i></div>
+                        <div class="stat-info">
+                            <h3>Total Employees</h3>
+                            <p id="total-employees">0</p>
+                        </div>
+                    </div>
+                    <div class="stat-card">
+                        <div class="stat-icon"><i class="fas fa-comment"></i></div>
+                        <div class="stat-info">
+                            <h3>Total Feedback</h3>
+                            <p id="total-feedback">0</p>
+                        </div>
+                    </div>
+                    <div class="stat-card">
+                        <div class="stat-icon"><i class="fas fa-star"></i></div>
+                        <div class="stat-info">
+                            <h3>Average Rating</h3>
+                            <p id="average-rating">0</p>
+                        </div>
+                    </div>
+                    <div class="stat-card">
+                        <div class="stat-icon"><i class="fas fa-venus-mars"></i></div>
+                        <div class="stat-info">
+                            <h3>Avg. Gender Equality</h3>
+                            <p id="average-gender-equality">0</p>
+                        </div>
+                    </div>
+                </div>
+                
+                <!-- Charts and Graphs Section -->
+                <div class="charts-section">
+                    <h2>Analytics Dashboard</h2>
+                    
+                    <div class="chart-row">
+                            <div class="chart-container">
+                            <h3>Department Distribution</h3>
+                            <canvas id="department-chart"></canvas>
+                        </div>
+                        
+                        <div class="chart-container">
+                            <h3>Feedback Sentiment</h3>
+                            <canvas id="sentiment-chart"></canvas>
+                        </div>
+                    </div>
+                    
+                    <div class="chart-row">
+                        <div class="chart-container">
+                            <h3>Performance by Department</h3>
+                            <canvas id="ratings-chart"></canvas>
+                        </div>
+                        
+                        <div class="chart-container">
+                            <h3>Feedback Trends</h3>
+                            <canvas id="feedback-trends"></canvas>
+                        </div>
+                    </div>
+                </div>
+                
+                <!-- Recent History Section -->
+                <div class="recent-history-section">
+                    <h3><i class="fas fa-history"></i> Recent Activity</h3>
+                    
+                    <div class="recent-history-container">
+                        <div class="recent-feedback">
+                            <h4>Recent Feedback</h4>
+                            <div class="recent-list" id="recent-feedback">
+                                <!-- Recent feedback items will be populated here -->
+                            </div>
+                        </div>
+                        
+                        <div class="recent-employees">
+                            <h4>Recent Employee Updates</h4>
+                            <div class="recent-list" id="recent-employees">
+                                <!-- Recent employee updates will be populated here -->
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </div>
+
+    <script src="js/script.js"></script>
+</body>
+</html>
+
+</html>

@@ -1,0 +1,75 @@
+[2025-11-26 18:55:25] === addFeedback.php request received ===
+[2025-11-26 18:55:25] Raw input: {
+    "rating":  4,
+    "message":  "Test feedback",
+    "department":  "Tech",
+    "name":  "Test User",
+    "date":  "2025-11-26T23:25:24.9655815+05:30"
+}
+[2025-11-26 18:55:25] Decoded data: {"rating":4,"message":"Test feedback","department":"Tech","name":"Test User","date":"2025-11-26T23:25:24.9655815+05:30"}
+[2025-11-26 18:55:25] Extracted: name=Test User, dept=Tech, msg=Test feedback, rating=4, date=2025-11-26T23:25:24.9655815+05:30
+[2025-11-26 18:55:25] Attempting INSERT into feedback table
+[2025-11-26 18:55:25] INSERT result: success
+[2025-11-26 18:55:25] Response sent: success=true
+[2025-11-26 18:56:07] === addFeedback.php request received ===
+[2025-11-26 18:56:07] Raw input: {
+    "rating":  5,
+    "message":  "Test feedback 2",
+    "department":  "HR",
+    "name":  "Test User 2",
+    "date":  "2025-11-26T23:26:07.2147732+05:30"
+}
+[2025-11-26 18:56:07] Decoded data: {"rating":5,"message":"Test feedback 2","department":"HR","name":"Test User 2","date":"2025-11-26T23:26:07.2147732+05:30"}
+[2025-11-26 18:56:07] Extracted: name=Test User 2, dept=HR, msg=Test feedback 2, rating=5, date=2025-11-26T23:26:07.2147732+05:30
+[2025-11-26 18:56:07] Attempting INSERT into feedback table
+[2025-11-26 18:56:07] INSERT result: success
+[2025-11-26 18:56:07] Response sent: success=true
+[2025-11-26 18:57:49] === addFeedback.php request received ===
+[2025-11-26 18:57:49] Raw input: {"name":"trupti","department":"Finance","message":"not recommending","rating":2,"date":"2025-11-26T17:57:49.094Z"}
+[2025-11-26 18:57:49] Decoded data: {"name":"trupti","department":"Finance","message":"not recommending","rating":2,"date":"2025-11-26T17:57:49.094Z"}
+[2025-11-26 18:57:49] Extracted: name=trupti, dept=Finance, msg=not recommending, rating=2, date=2025-11-26T17:57:49.094Z
+[2025-11-26 18:57:49] Attempting INSERT into feedback table
+[2025-11-26 18:57:49] INSERT result: success
+[2025-11-26 18:57:49] Response sent: success=true
+[2025-11-26 19:03:04] === addFeedback.php request received ===
+[2025-11-26 19:03:04] Raw input: {"name":"trupti","department":"Design","message":"-","rating":2,"date":"2025-11-26T18:03:04.775Z"}
+[2025-11-26 19:03:04] Decoded data: {"name":"trupti","department":"Design","message":"-","rating":2,"date":"2025-11-26T18:03:04.775Z"}
+[2025-11-26 19:03:04] Extracted: name=trupti, dept=Design, msg=-, rating=2, date=2025-11-26T18:03:04.775Z
+[2025-11-26 19:03:04] Attempting INSERT into feedback table
+[2025-11-26 19:03:04] INSERT result: success
+[2025-11-26 19:03:04] Response sent: success=true
+[2025-11-26 19:03:07] === addFeedback.php request received ===
+[2025-11-26 19:03:07] Raw input: {"name":"trupti","department":"Design","message":"-","rating":2,"date":"2025-11-26T18:03:07.341Z"}
+[2025-11-26 19:03:07] Decoded data: {"name":"trupti","department":"Design","message":"-","rating":2,"date":"2025-11-26T18:03:07.341Z"}
+[2025-11-26 19:03:07] Extracted: name=trupti, dept=Design, msg=-, rating=2, date=2025-11-26T18:03:07.341Z
+[2025-11-26 19:03:07] Attempting INSERT into feedback table
+[2025-11-26 19:03:07] INSERT result: success
+[2025-11-26 19:03:07] Response sent: success=true
+[2025-11-26 20:43:15] === addFeedback.php request received ===
+[2025-11-26 20:43:15] Raw input: {"name":"megha","department":"Operations","message":"nice","rating":5,"date":"2025-11-26T19:43:15.471Z"}
+[2025-11-26 20:43:15] Decoded data: {"name":"megha","department":"Operations","message":"nice","rating":5,"date":"2025-11-26T19:43:15.471Z"}
+[2025-11-26 20:43:15] Extracted: name=megha, dept=Operations, msg=nice, rating=5, date=2025-11-26T19:43:15.471Z
+[2025-11-26 20:43:15] Attempting INSERT into feedback table
+[2025-11-26 20:43:15] INSERT result: success
+[2025-11-26 20:43:15] Response sent: success=true
+[2025-11-27 03:12:49] === addFeedback.php request received ===
+[2025-11-27 03:12:49] Raw input: {"name":"employee1","department":"HR","message":"No comments provided","rating":4,"date":"2025-11-27T02:12:49.915Z"}
+[2025-11-27 03:12:49] Decoded data: {"name":"employee1","department":"HR","message":"No comments provided","rating":4,"date":"2025-11-27T02:12:49.915Z"}
+[2025-11-27 03:12:49] Extracted: name=employee1, dept=HR, msg=No comments provided, rating=4, date=2025-11-27T02:12:49.915Z
+[2025-11-27 03:12:49] Attempting INSERT into feedback table
+[2025-11-27 03:12:49] INSERT result: success
+[2025-11-27 03:12:49] Response sent: success=true
+[2025-11-28 15:54:27] === addFeedback.php request received ===
+[2025-11-28 15:54:27] Raw input: {"name":"trupti","department":"Design","message":"No comments provided","rating":4,"date":"2025-11-28T14:54:27.460Z"}
+[2025-11-28 15:54:27] Decoded data: {"name":"trupti","department":"Design","message":"No comments provided","rating":4,"date":"2025-11-28T14:54:27.460Z"}
+[2025-11-28 15:54:27] Extracted: name=trupti, dept=Design, msg=No comments provided, rating=4, date=2025-11-28T14:54:27.460Z
+[2025-11-28 15:54:27] Attempting INSERT into feedback table
+[2025-11-28 15:54:27] INSERT result: success
+[2025-11-28 15:54:27] Response sent: success=true
+[2025-11-28 16:46:28] === addFeedback.php request received ===
+[2025-11-28 16:46:28] Raw input: {"name":"tanvi","department":"HR","message":"No comments provided","rating":5,"date":"2025-11-28T15:46:28.924Z"}
+[2025-11-28 16:46:28] Decoded data: {"name":"tanvi","department":"HR","message":"No comments provided","rating":5,"date":"2025-11-28T15:46:28.924Z"}
+[2025-11-28 16:46:28] Extracted: name=tanvi, dept=HR, msg=No comments provided, rating=5, date=2025-11-28T15:46:28.924Z
+[2025-11-28 16:46:28] Attempting INSERT into feedback table
+[2025-11-28 16:46:28] INSERT result: success
+[2025-11-28 16:46:28] Response sent: success=true
